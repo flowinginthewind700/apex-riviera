@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "sourceUrl": "https://apex-riviera.vercel.app/",
+  "capturedAt": "2026-12-29T14:28:25.000Z",
+  "includedFiles": 49,
+  "totalIncludedBytes": 13464627,
+  "records": [
+    {
+      "path": "autos/countach0.bin",
+      "url": "https://apex-riviera.vercel.app/autos/countach0.bin",
+      "status": 200,
+      "bytes": 505080,
+      "sha256": "6f396f2eccfb6bf60b18009790413df2d371c0a1d1f44a02c77b6ed7719f5d10"
+    },
+    {
+      "path": "autos/countach1.bin",
+      "url": "https://apex-riviera.vercel.app/autos/countach1.bin",
+      "status": 200,
+      "bytes": 190785,
+      "sha256": "8bc371d460e35d5cc498c578b10c2a9b91797da9548574c76afd84041432f7f7"
+    },
+    {
+      "path": "autos/gallardo0.bin",
+      "url": "https://apex-riviera.vercel.app/autos/gallardo0.bin",
+      "status": 200,
+      "bytes": 602116,
+      "sha256": "a4360749fb4c6f6af13f8bad6811db6371661e5211a61e78eacb4064495aa73f"
+    },
+    {
+      "path": "autos/gallardo1.bin",
+      "url": "https://apex-riviera.vercel.app/autos/gallardo1.bin",
+      "status": 200,
+      "bytes": 186313,
+      "sha256": "f6cae50e3fede5492a392af83957cbab8d9e959d314e90cc461f7e8669c6c937"
+    },
+    {
+      "path": "autos/italia0.bin",
+      "url": "https://apex-riviera.vercel.app/autos/italia0.bin",
+      "status": 200,
+      "bytes": 2298615,
+      "sha256": "8854034aff04b1b1d80f74ac70375c6345e2925cd6bd1475dd2de40a96a2e7f8"
+    },
+    {
+      "path": "autos/italia1.bin",
+      "url": "https://apex-riviera.vercel.app/autos/italia1.bin",
+      "status": 200,
+      "bytes": 951915,
+      "sha256": "989da5a0fc761f18fefc7181be6ca2346735687aa025b109314e3591599dae56"
+    },
+    {
+      "path": "autos/svj0.bin",
+      "url": "https://apex-riviera.vercel.app/autos/svj0.bin",
+      "status": 200,
+      "bytes": 2311563,
+      "sha256": "e489e352a5757c887280073cf48afb6a4b7eb6e7cee58d7f38f1863b971e3bbb"
+    },
+    {
+      "path": "autos/svj1.bin",
+      "url": "https://apex-riviera.vercel.app/autos/svj1.bin",
+      "status": 200,
+      "bytes": 924929,
+      "sha256": "7523ced8c7268c7db67409e914d8b86e492cd056b02516a65f8f0d62b27ddca3"
+    },
+    {
+      "path": "Barlow-OFL.txt",
+      "url": "https://apex-riviera.vercel.app/Barlow-OFL.txt",
+      "status": 200,
+      "bytes": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "bold.ttf",
+      "url": "https://apex-riviera.vercel.app/bold.ttf",
+      "status": 200,
+      "bytes": 109912,
+      "sha256": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65"
+    },
+    {
+      "path": "breakup.js",
+      "url": "https://apex-riviera.vercel.app/breakup.js",
+      "status": 200,
+      "bytes": 5700,
+      "sha256": "e7d6d74944d46be7449cd71efe94bb4949c8a579e21a6a6f92bc0a32f937c79d"
+    },
+    {
+      "path": "cars.js",
+      "url": "https://apex-riviera.vercel.app/cars.js",
+      "status": 200,
+      "bytes": 21326,
+      "sha256": "37a8e71bb5f20d60d3e6c311b8dc223f6f383b39ffbc714dfbe3b0f20783532e"
+    },
+    {
+      "path": "course.mjs",
+      "url": "https://apex-riviera.vercel.app/course.mjs",
+      "status": 200,
+      "bytes": 2325,
+      "sha256": "2c32b0c2ce20e78c2e708107eb55d1c52bcb13840c0c76b74f3ca9f722d1ac80"
+    },
+    {
+      "path": "credits.txt",
+      "url": "https://apex-riviera.vercel.app/credits.txt",
+      "status": 200,
+      "bytes": 3246,
+      "sha256": "1594e76b8520a42c49380e72d622b087c38e2210d57ccc5d72729cb24e487e36"
+    },
+    {
+      "path": "effects.js",
+      "url": "https://apex-riviera.vercel.app/effects.js",
+      "status": 200,
+      "bytes": 5727,
+      "sha256": "06e98c30080d5722bd5eddf6c8c0611fcf62ea2088e24c21ba7e040461c8a241"
+    },
+    {
+      "path": "index.html",
+      "url": "https://apex-riviera.vercel.app/index.html",
+      "status": 200,
+      "bytes": 5276,
+      "sha256": "5672b3436bc7aa698a7f47f13eaf624ff06a829072cbd4c209f0b5a2ecb446af"
+    },
+    {
+      "path": "launch.js",
+      "url": "https://apex-riviera.vercel.app/launch.js",
+      "status": 200,
+      "bytes": 9755,
+      "sha256": "3c5963ab6b2996c8a3aea0e9e90cb8368d9bf6e50186cc91f943dcdbf7997eea"
+    },
+    {
+      "path": "lib/LICENSE",
+      "url": "https://apex-riviera.vercel.app/lib/LICENSE",
+      "status": 200,
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "lib/three.core.min.js",
+      "url": "https://apex-riviera.vercel.app/lib/three.core.min.js",
+      "status": 200,
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+    },
+    {
+      "path": "lib/three.module.js",
+      "url": "https://apex-riviera.vercel.app/lib/three.module.js",
+      "status": 200,
+      "bytes": 38,
+      "sha256": "3cc8eea2e3829f2803107c2008027a0aed28a30b64d4fa7fc0824d0bdebe081f"
+    },
+    {
+      "path": "lib/three.module.min.js",
+      "url": "https://apex-riviera.vercel.app/lib/three.module.min.js",
+      "status": 200,
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+    },
+    {
+      "path": "live.js",
+      "url": "https://apex-riviera.vercel.app/live.js",
+      "status": 200,
+      "bytes": 4745,
+      "sha256": "d0eaf83ef55a55d01ab8614c052edee8fdaa9aaa08cd7044eee87e8fadca9a6c"
+    },
+    {
+      "path": "main.js",
+      "url": "https://apex-riviera.vercel.app/main.js",
+      "status": 200,
+      "bytes": 1456,
+      "sha256": "58658d4d20339f69f04602c9abb83033706621a194aa16fb20482c6831ede0b4"
+    },
+    {
+      "path": "mirror.js",
+      "url": "https://apex-riviera.vercel.app/mirror.js",
+      "status": 200,
+      "bytes": 2667,
+      "sha256": "306fff21860854c9051bd588a692a4d090a265b69418cffaa31256632b873d3d"
+    },
+    {
+      "path": "nitro.js",
+      "url": "https://apex-riviera.vercel.app/nitro.js",
+      "status": 200,
+      "bytes": 8929,
+      "sha256": "3184e361282a0a3adecaa6b388be2893919b93b2725ee4261221b545d54b01f9"
+    },
+    {
+      "path": "optics.js",
+      "url": "https://apex-riviera.vercel.app/optics.js",
+      "status": 200,
+      "bytes": 5978,
+      "sha256": "8ac1453ec28aaf0ba0eae5ae1063b5cc433b198fcb3fcff2b06adb5b09c41db3"
+    },
+    {
+      "path": "overlay.js",
+      "url": "https://apex-riviera.vercel.app/overlay.js",
+      "status": 200,
+      "bytes": 4473,
+      "sha256": "5639e2498bf026f6c5a00171d5fab1dc5a54753917668233e49b9979df66595b"
+    },
+    {
+      "path": "race.mjs",
+      "url": "https://apex-riviera.vercel.app/race.mjs",
+      "status": 200,
+      "bytes": 9298,
+      "sha256": "95819129139898e9f8f328d031be72e9228efec75de4e88bcb98bfe458763914"
+    },
+    {
+      "path": "road.js",
+      "url": "https://apex-riviera.vercel.app/road.js",
+      "status": 200,
+      "bytes": 28762,
+      "sha256": "f6adcd4bc0bfd679c46ff30840d9848792d3d2aaaa78f421ddbc58d0ad48313f"
+    },
+    {
+      "path": "scenery/cement.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/cement.webp",
+      "status": 200,
+      "bytes": 153650,
+      "sha256": "f6d1f0d1fc99b8f09198c2d1094f284fb63e81df7b803f652774db6e78e8777c"
+    },
+    {
+      "path": "scenery/clear.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/clear.webp",
+      "status": 200,
+      "bytes": 310902,
+      "sha256": "cc083ddec95937bdcc8abd9ac459692cc730415d507bce773fad31fede52bf7c"
+    },
+    {
+      "path": "scenery/face.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/face.webp",
+      "status": 200,
+      "bytes": 328260,
+      "sha256": "73cb878b5090288a5f521569d9dd8b92ffd7a4b66a7f87bf858ffa0a7902939b"
+    },
+    {
+      "path": "scenery/facet001.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/facet001.webp",
+      "status": 200,
+      "bytes": 28442,
+      "sha256": "415b65fb8236c32bba807c5159daaf6005a7725d6b55b5f92d964f7d73c1096e"
+    },
+    {
+      "path": "scenery/facet006.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/facet006.webp",
+      "status": 200,
+      "bytes": 23368,
+      "sha256": "bc1e9b3a48a488574f0648bd88e9fd6e287e1956d92400d7d8b7510d35adb5c4"
+    },
+    {
+      "path": "scenery/facet019A.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/facet019A.webp",
+      "status": 200,
+      "bytes": 122874,
+      "sha256": "2c2dcb2c68e093f7d299b24da71ffce713eb5e659eb1e27ab8a6a390c8fad94c"
+    },
+    {
+      "path": "scenery/facet024A.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/facet024A.webp",
+      "status": 200,
+      "bytes": 29764,
+      "sha256": "54d4e0d1f7d4121035ea79dfe1db77c8f0d251fcf978632eca146c25d7200981"
+    },
+    {
+      "path": "scenery/horizon.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/horizon.webp",
+      "status": 200,
+      "bytes": 99430,
+      "sha256": "2289207d7533850db21e76fbe38e6003641fdf5d7270907c7774bbf3d21d900f"
+    },
+    {
+      "path": "scenery/ledge.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/ledge.webp",
+      "status": 200,
+      "bytes": 547966,
+      "sha256": "b8103cf63e0801e808fc3080e6d3273503deed811f78cf13ae0a17aabfcfdea8"
+    },
+    {
+      "path": "scenery/moss.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/moss.webp",
+      "status": 200,
+      "bytes": 439006,
+      "sha256": "d5a5b04b011cfaaa78ef29a0686dc3bf7db8543eb2237820dc04a092d496189e"
+    },
+    {
+      "path": "scenery/orchard.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/orchard.webp",
+      "status": 200,
+      "bytes": 243274,
+      "sha256": "409a901a7ea336e3e3265c489111a5bd4c43367810cf8016e306b2f0fa4ef2cc"
+    },
+    {
+      "path": "scenery/pines.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/pines.webp",
+      "status": 200,
+      "bytes": 302706,
+      "sha256": "b58c0f2c14939e7e9cdc0f7a203292fc744ea2cbecf15eed6423d8d523b6cb51"
+    },
+    {
+      "path": "scenery/relief.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/relief.webp",
+      "status": 200,
+      "bytes": 566420,
+      "sha256": "25dab08c371b7486c5fe38b49c828af91ab5c56181fd96fa4b3285ad5ac2de1d"
+    },
+    {
+      "path": "scenery/trunk.webp",
+      "url": "https://apex-riviera.vercel.app/scenery/trunk.webp",
+      "status": 200,
+      "bytes": 89008,
+      "sha256": "1c14f68eee88998b3b5b70aaa04fb740a8931dd1ea34697d545765ebfa99b519"
+    },
+    {
+      "path": "sound.js",
+      "url": "https://apex-riviera.vercel.app/sound.js",
+      "status": 200,
+      "bytes": 16395,
+      "sha256": "50801133337b520eccf217b35b1eb4f22c963a86d43e3097e4ba494c62136097"
+    },
+    {
+      "path": "stage.js",
+      "url": "https://apex-riviera.vercel.app/stage.js",
+      "status": 200,
+      "bytes": 6631,
+      "sha256": "3256170ad32e7b4ba9f123a3ae8c268a5f70714b50523de96142bb2174d8b997"
+    },
+    {
+      "path": "style.css",
+      "url": "https://apex-riviera.vercel.app/style.css",
+      "status": 200,
+      "bytes": 9459,
+      "sha256": "7cde30b3a6ce77642a5b6219145aea68afcffa7c40f21492f2378477300d2705"
+    },
+    {
+      "path": "track/paving.webp",
+      "url": "https://apex-riviera.vercel.app/track/paving.webp",
+      "status": 200,
+      "bytes": 995288,
+      "sha256": "9bfd0219a337c1dd2e30046bcb5a5ebad09484dd3dc642a97339c5ec7f4f1a71"
+    },
+    {
+      "path": "track/wear.webp",
+      "url": "https://apex-riviera.vercel.app/track/wear.webp",
+      "status": 200,
+      "bytes": 190052,
+      "sha256": "29a3242a422947fc6b736371c211008d2eb47678b63a9c1774a168442b23ad61"
+    },
+    {
+      "path": "world.js",
+      "url": "https://apex-riviera.vercel.app/world.js",
+      "status": 200,
+      "bytes": 35313,
+      "sha256": "cf92e3dc210305a4782f742bea02dcd42d54bb5a13d2ac2827d913ee89c3ff06"
+    }
+  ]
+}

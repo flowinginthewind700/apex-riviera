@@ -1,0 +1,14 @@
+{
+  "name": "apex-riviera",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "manifest": "node tools/generate-manifest.mjs",
+    "verify": "node tools/verify-site.mjs site",
+    "dev": "node serve.mjs site 5190 /apex-riviera/",
+    "build": "node build.mjs",
+    "preview": "node serve.mjs dist 4190 /apex-riviera/"
+  }
+}

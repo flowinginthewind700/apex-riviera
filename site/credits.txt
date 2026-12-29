@@ -1,0 +1,70 @@
+APEX / RIVIERA
+A fictional road race. Original course, bridge, signage and advertising graphics.
+Surface maps include two CC0 asphalt scans from Poly Haven.
+https://polyhaven.com/a/aerial_asphalt_01
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/license
+Vehicle art credits
+
+Lamborghini Aventador SVJ SDC ( FREE ) by SDC PERFORMANCE™️
+https://sketchfab.com/3d-models/lamborghini-aventador-svj-sdc-free-784e4656aca649cca55d6b18740a19b2
+This vehicle retains the REDLINE Blender adaptation, including the plate
+bracket, curved brake light, wheel corrections and mesh optimization.
+
+Ferrari 458 Italia by vicent091036
+https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6
+Source via Three.js examples/models/gltf/ferrari.glb
+https://github.com/mrdoob/three.js/issues/23089
+Adapted with a new lofted hardtop, glazing, seals and hardware.
+
+Free Lamborghini Countach 2021 by ALIEEEN
+Credited in the original mesh as Desiccated_Lemon
+https://sketchfab.com/3d-models/free-lamborghini-countach-2021-cf4e16b74ef7499abbdf591c665fc0ee
+Adapted with rear deck louvres, center brake light and trim.
+
+Free Lamborghini Gallardo 2004 by ALIEEEN
+Credited in the original mesh as Desiccated_Lemon
+https://sketchfab.com/3d-models/free-lamborghini-gallardo-2004-e6a7d7e98f4c46ca841eb930184b0f09
+Adapted with a high rear aerofoil, end plates and mirrored lighting.
+
+All four vehicle models are licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/
+The Lamborghini models were retrieved through Objaverse.
+Rival vehicles were adapted with Blender and Three.js. Changes include
+detail reduction, wheel placement, brake assemblies, underbody parts,
+race plates, body finishes, graphics, lighting, steering and impact effects.
+These are fictional racing modifications. Manufacturers and model artists
+are not affiliated with the game and do not endorse it.
+RIVIERA • Environment
+
+Original terrain, harbor, architecture, vegetation, boat geometry, wave and
+weather rendering built for this circuit. Landmarks and geography are fictional.
+The marina shows moored boats. Rolling waves, shallow water and wake foam
+are shader approximations. They do not model fluid dynamics.
+
+The following CC0 materials have been converted to WebP for the game.
+https://polyhaven.com/license
+
+Pizzo Pernice (Pure Sky) by Andreas Mischok and Jarod Guest
+https://polyhaven.com/a/pizzo_pernice_puresky
+Ballito Rocky Beach by Dario Barresi
+https://polyhaven.com/a/ballito_rocky_beach
+Marble Cliff 02 by Amal Kumar, color and normal
+https://polyhaven.com/a/marble_cliff_02
+Rock Face 03 by Dario Barresi and Rico Cilliers
+https://polyhaven.com/a/rock_face_03
+Mossy Rock and Aerial Grass Rock by Rob Tuytel
+https://polyhaven.com/a/mossy_rock
+https://polyhaven.com/a/aerial_grass_rock
+Brushed Concrete by Dimitrios Savva and Dario Barresi
+https://polyhaven.com/a/brushed_concrete
+
+ambientCG materials under CC0
+https://docs.ambientcg.com/license/
+https://ambientcg.com/a/Bark002
+https://ambientcg.com/a/Facade001
+https://ambientcg.com/a/Facade006
+https://ambientcg.com/a/Facade019A
+https://ambientcg.com/a/Facade024A
+
+Three.js • MIT license at lib/LICENSE. Barlow • SIL Open Font License at Barlow-OFL.txt.
