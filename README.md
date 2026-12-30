@@ -18,6 +18,8 @@ are preserved without rebuilding or rewriting them.
   without rewriting application files
 - `serve.mjs`: local static preview server with the required
   `/apex-riviera/` base path
+- `scripts/browser-qa.mjs`: exercises the WebGL menu, run simulation, race
+  reset, pause/resume, audio toggle and mobile touch layout in headless Chrome
 
 All application URLs are relative, so the untouched capture runs under the
 GitHub Pages project path.
@@ -28,6 +30,7 @@ GitHub Pages project path.
 npm ci
 npm run verify
 npm run build
+npm run qa
 npm run preview
 ```
 
@@ -49,8 +52,12 @@ The title screen also offers Race and Watch run modes.
 ## Deployment
 
 Every push to `main` runs `.github/workflows/deploy.yml`, verifies the captured
-files, copies `site/` to `dist/` without modifying application files, and
-deploys the result to GitHub Pages.
+files, copies `site/` to `dist/` without modifying application files, runs
+desktop and mobile browser smoke tests, and deploys the result to GitHub Pages.
+
+To smoke-test an already deployed copy, set `APEX_QA_URL` to its project URL.
+The test appends `?low=1` so software WebGL runners finish reliably. Screenshots
+are written to `qa-artifacts/`, which is ignored by Git.
 
 ## Attribution
 

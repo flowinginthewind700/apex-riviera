@@ -9,6 +9,14 @@
     "verify": "node tools/verify-site.mjs site",
     "dev": "node serve.mjs site 5190 /apex-riviera/",
     "build": "node build.mjs",
-    "preview": "node serve.mjs dist 4190 /apex-riviera/"
+    "preview": "node serve.mjs dist 4190 /apex-riviera/",
+    "qa": "node scripts/browser-qa.mjs",
+    "test": "npm run verify && npm run build && npm run qa"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
